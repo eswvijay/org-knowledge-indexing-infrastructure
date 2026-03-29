@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.DS_Store
+*.js.map
+*.d.ts
+!jest.config.js
+cdk.out/
+.cdk.staging/
+*.tsbuildinfo
